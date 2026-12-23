@@ -1,7 +1,8 @@
 # Late Again Excuse
 
-[![make.fun](https://make.fun/badge.svg)](https://make.fun/c/u-quiet-sparrow-22-9206-late-again-the-one-line-8c89cb89)
-[![make.fun](https://make.fun/badge.svg)](https://make.fun)
+[![make.fun](https://make.fun/badge/u-quiet-sparrow-22-9206-late-again-the-one-line-8c89cb89.svg)](https://make.fun/c/u-quiet-sparrow-22-9206-late-again-the-one-line-8c89cb89)
+[![rank](https://make.fun/badge/u-quiet-sparrow-22-9206-late-again-the-one-line-8c89cb89/qaz19qpl/late-again-excuse-20261223/rank.svg)](https://make.fun/c/u-quiet-sparrow-22-9206-late-again-the-one-line-8c89cb89)
+[![reward](https://make.fun/badge/u-quiet-sparrow-22-9206-late-again-the-one-line-8c89cb89/qaz19qpl/late-again-excuse-20261223/reward.svg)](https://make.fun/c/u-quiet-sparrow-22-9206-late-again-the-one-line-8c89cb89)
 [![GitHub](https://img.shields.io/badge/GitHub-qaz19qpl-181717?logo=github)](https://github.com/qaz19qpl)
 
 A tiny Python program that writes one funny one-line excuse for being
